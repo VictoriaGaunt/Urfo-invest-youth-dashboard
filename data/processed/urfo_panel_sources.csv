@@ -1,0 +1,18 @@
+﻿target_variable,source_file,indicator_code,subsection_filter,status,comment
+inv_total_mln_rub,data_investments_urfo_2018_2024.csv,Y477050016,Всего,ok,"rows=12; years=[np.int64(2022), np.int64(2024)]"
+inv_pc,data_socio_economic_urfo_2018_2024.csv,Y477110108,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+grp_pc,data_socio_economic_urfo_2018_2024.csv,Y477110006,,ok,"rows=36; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023)]"
+median_wage,data_socio_economic_urfo_2018_2024.csv,Y477110208,,ok,"rows=18; years=[np.int64(2019), np.int64(2021), np.int64(2023)]"
+population_total,data_demography_urfo_2018_2024.csv,Y477010003,,ok,"rows=36; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023)]"
+innov_activity,data_18_socio_economic_urfo_2018_2024.csv,Y477110143,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+innov_goods_share,data_socio_economic_urfo_2018_2024.csv,Y477110235,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+innov_cost_share,data_18_socio_economic_urfo_2018_2024.csv,Y477110101,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+rd_orgs,data_18_socio_economic_urfo_2018_2024.csv,Y477110259,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+researchers_total,data_18_socio_economic_urfo_2018_2024.csv,Y477110473,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+graduates_bsm_thousand,data_socio_economic_urfo_2018_2024.csv,Y477110054,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+postgraduate_count,data_socio_economic_urfo_2018_2024.csv,Y477110436,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+doctoral_count,data_socio_economic_urfo_2018_2024.csv,Y477110447,,ok,"rows=42; years=[np.int64(2018), np.int64(2019), np.int64(2020), np.int64(2021), np.int64(2022), np.int64(2023), np.int64(2024)]"
+youth_pop_15_34,data_women_men_urfo_2018_2024.csv,,"15–19, 20–24, 25–29, 30–34",missing,age population rows not found
+youth_labor_force_15_34,emiss_34061_labor_force_age.csv,,"15‒19, 15-19, 15–19, 20‒24, 20-24, 20–24, 25‒29, 25-29, 25–29, 30‒34, 30-34, 30–34",missing,no rows after region/period/age filters
+youth_unemployed_15_34,emiss_33414_unemployed_ilo_age.csv,,"15‒19, 15-19, 15–19, 20‒24, 20-24, 20–24, 25‒29, 25-29, 25–29, 30‒34, 30-34, 30–34",missing,no rows after region/period/age filters
+neet_15_24,emiss_58711_neet_15_24.csv,58711,,missing,"Downloaded file contains only Russian Federation rows, no UrFO regional observations. Regional panel keeps NEET as no data."

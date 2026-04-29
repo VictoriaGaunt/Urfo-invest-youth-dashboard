@@ -4,31 +4,26 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c619b2b-9e74-454f-baf9-a293dc76fa90" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.github/workflows/pages.yml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/Urfo invest youth dashboard.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/dashboard/app.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/processed/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/processed/urfo_panel_demo.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/processed/urfo_panel_template.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/raw/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/data/sources/sources_and_indicators.csv" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/SOURCES.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/analytical_note.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/model/model_urfo_panel.R" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/reports/model_results_template.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/build_innovation_index.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/build_urfo_panel_from_downloads.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/export_static_dashboard.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/scripts/validate_panel.py" afterDir="false" />
+    <list default="true" id="3c619b2b-9e74-454f-baf9-a293dc76fa90" name="Changes" comment="new form and data">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/processed/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/_catalog/description_regions_collection_102_v20260313.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/_catalog/tochno_urfo_indicator_candidates.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/_catalog/tochno_urfo_indicator_catalog.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/fedstat_sdmx/data_43010_full_inv_pc.sdmx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/tochno_regions_collection_urfo/data_demography_urfo_2018_2023.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/tochno_regions_collection_urfo/data_employment_urfo_2018_2023.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/tochno_regions_collection_urfo/data_industry_urfo_2018_2023.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/tochno_regions_collection_urfo/data_investments_urfo_2018_2023.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/tochno_regions_collection_urfo/data_labor_urfo_2018_2023.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/data/raw/tochno_regions_collection_urfo/data_socio_economic_urfo_2018_2023.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/build_innovation_index.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/build_urfo_panel_from_downloads.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/inspect_raw_files.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/make_tochno_urfo_slim.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/rebuild_tochno_catalog_from_urfo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts/search_indicator_catalog.py" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -47,11 +42,27 @@
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="INCOMING_COMMITS_CHECK_STRATEGY" value="FETCH" />
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "VictoriaGaunt"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/VictoriaGaunt/Urfo-invest-youth-dashboard.git",
+    "accountId": "89ef47a2-2ee4-4d28-a3f2-19832cee22a6"
+  }
+}]]></component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
@@ -72,7 +83,8 @@
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "master",
+    "git-widget-placeholder": "main",
+    "git.auto.fetch.suggestion.counter": "1",
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "last_opened_file_path": "C:/Users/vikaa/PycharmProjects/Urfo invest youth dashboard",
@@ -114,8 +126,17 @@
       <option name="presentableId" value="Default" />
       <updated>1777457213226</updated>
       <workItem from="1777457214256" duration="8691000" />
-      <workItem from="1777471184408" duration="2287000" />
+      <workItem from="1777471184408" duration="12316000" />
     </task>
+    <task id="LOCAL-00001" summary="new form and data">
+      <option name="closed" value="true" />
+      <created>1777476345777</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777476345778</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -137,5 +158,9 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="new form and data" />
+    <option name="LAST_COMMIT_MESSAGE" value="new form and data" />
   </component>
 </project>
