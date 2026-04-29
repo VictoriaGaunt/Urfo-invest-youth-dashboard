@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.DS_Store
+reports/*.html
+reports/*.png
+data/raw/*.csv
+data/raw/*.csv.gz
+data/raw/*.zip
+data/raw/*.xlsx
+data/raw/*.parquet
+!data/raw/README.md
+!data/processed/urfo_panel_template.csv
+!data/processed/urfo_panel_demo.csv
