@@ -1,14 +1,50 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c619b2b-9e74-454f-baf9-a293dc76fa90" name="Changes" comment="" />
+    <list default="true" id="3c619b2b-9e74-454f-baf9-a293dc76fa90" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.github/workflows/pages.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/Urfo invest youth dashboard.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dashboard/app.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/urfo_panel_demo.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/processed/urfo_panel_template.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/raw/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/data/sources/sources_and_indicators.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/SOURCES.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/analytical_note.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/model/model_urfo_panel.R" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/reports/model_results_template.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/build_innovation_index.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/build_urfo_panel_from_downloads.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/export_static_dashboard.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/scripts/validate_panel.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="42" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -17,10 +53,10 @@
     <commands />
     <urls />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3D1kxkACe69fcD3apyhpG1gion5" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -31,15 +67,37 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "C:/Users/vikaa/PycharmProjects/Urfo invest youth dashboard",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "settings.sync",
     "to.speed.mode.migration.done": "true",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\vikaa\PycharmProjects\Urfo invest youth dashboard" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\vikaa\PycharmProjects\Urfo invest youth dashboard\data\raw" />
+      <recent name="C:\Users\vikaa\PycharmProjects\Urfo invest youth dashboard\data\processed" />
+      <recent name="C:\Users\vikaa\PycharmProjects\Urfo invest youth dashboard\dashboard" />
+      <recent name="C:\Users\vikaa\PycharmProjects\Urfo invest youth dashboard\model" />
+      <recent name="C:\Users\vikaa\PycharmProjects\Urfo invest youth dashboard\scripts" />
+    </key>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -55,11 +113,29 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1777457213226</updated>
-      <workItem from="1777457214256" duration="2000" />
+      <workItem from="1777457214256" duration="8691000" />
+      <workItem from="1777471184408" duration="2287000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="true" />
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

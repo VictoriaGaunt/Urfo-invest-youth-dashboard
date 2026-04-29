@@ -1,16 +1,24 @@
+# Python virtual environment
 .venv/
+venv/
 __pycache__/
 *.pyc
+
+# PyCharm
+.idea/
+
+# R local files
 .Rhistory
 .RData
-.DS_Store
-reports/*.html
-reports/*.png
-data/raw/*.csv
-data/raw/*.csv.gz
-data/raw/*.zip
-data/raw/*.xlsx
-data/raw/*.parquet
-!data/raw/README.md
-!data/processed/urfo_panel_template.csv
-!data/processed/urfo_panel_demo.csv
+.Rproj.user/
+
+# Huge raw datasets
+data/raw/tochno_regions_collection_selected/
+data/raw/data_regions_collection_102_v20260313_csv/
+*.zip
+*.7z
+*.rar
+
+# Streamlit secrets
+.streamlit/secrets.toml
+.env

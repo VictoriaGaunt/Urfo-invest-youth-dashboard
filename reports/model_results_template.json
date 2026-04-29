@@ -1,0 +1,15 @@
+{
+  "n_obs": null,
+  "n_regions": 6,
+  "years": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "r_squared_within": null,
+  "adj_r_squared_within": null,
+  "caveat": "Заполняется после запуска model/model_urfo_panel.R на реальных данных."
+}
